@@ -1,0 +1,2 @@
+# stagevermeg
+Software Engineering Intern, Vermeg  •  Developed a full-stack Spring Boot + Angular system validating regulatory files (EAR vs Manifest), improving data  consistency by 20%.  •  Built RESTful APIs with automated unit tests and CI/CD deployment via Git and Postman.  07/2023 – 08/2023  •  Collaborated in an Agile DevOps team to enhance software reliability and scalability.  Tools & Focus: Java, Spring Boot, Angular, MySQL, Postman, Full-Stack Development, Software Quality, DevOps
