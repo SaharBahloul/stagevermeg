@@ -1,0 +1,231 @@
+.container {
+  margin: 50px;
+  width: 350px;
+  font-size: small;
+}
+
+.actions {
+  margin-bottom: 20px;
+}
+
+.file-input-container {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.file-input-label {
+  border: 1px solid #ccc;
+  padding: 5px 10px;
+  border-radius: 5px;
+  cursor: pointer;
+}
+
+.file-input-label input[type="file"] {
+  display: none;
+}
+
+.uploadFile {
+  font-size: 14px;
+  color: rgb(119, 119, 119);
+}
+
+.selected-file {
+  margin-top: 10px;
+}
+
+.missing-jars {
+  margin-top: 20px;
+}
+
+.missing-jars h2 {
+  font-size: 18px;
+  margin-bottom: 10px;
+}
+
+.jar-list {
+  max-height: 300px; /* Adjust the height as needed */
+  overflow-y: auto;
+  padding: 0;
+  margin: 0;
+}
+
+.jar-list-item {
+  margin-bottom: 5px;
+  padding: 8px;
+  background: white;
+  font-size: small;
+  cursor: pointer;
+}
+
+.jar-list-item:hover {
+  background: #f9f9f9;
+}
+
+.jar-list-item:last-child {
+  margin-bottom: 0;
+}
+
+.add-jar {
+  margin-top: 20px;
+}
+.add-jar-button {
+  background-color: #2196F3;
+  color: #fff;
+}
+
+.add-jar-button:hover {
+  background-color: #1976D2;
+}
+.btn-primary {
+  background-color: #4CAF50;
+  color: #fff;
+}
+
+.btn-primary:hover {
+  background-color: #45a049;
+}
+.btn-secondary {
+  background-color: #f44336;
+  color: #fff;
+}
+
+.btn-secondary:hover {
+  background-color: #d32f2f;
+}
+
+hr {
+  border: none;
+  border-top: 1px solid #ccc;
+  margin-top: 20px;
+  margin-bottom: 20px;
+}
+
+.mat-tab-group {
+  width: 100%;
+}
+
+.mat-tab {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 5px;
+  padding: 10px;
+}
+
+.mat-tab-label {
+  display: flex;
+  align-items: center;
+  gap: 5px;
+  cursor: pointer;
+  font-size: 14px;
+  color: #555;
+  text-transform: uppercase;
+}
+
+.mat-tab-label .example-tab-icon {
+  font-size: 18px;
+}
+
+.mat-tab-body-wrapper {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 10px;
+}
+
+.mat-tab-body {
+  width: 100%;
+}
+
+.mat-tab-body-content {
+  padding: 10px;
+}
+
+.mat-tab-header {
+  background-color: #f9f9f9;
+}
+
+.mat-tab-body-pagination {
+  background-color: #f9f9f9;
+}
+
+.mat-tab-body .row {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 10px;
+}
+
+.col-sm {
+  flex-basis: 30%;
+  border: 1px solid black;
+  background-color: lightgrey;
+  padding: 10px;
+  border-radius: 5px;
+}
+
+.col-sm label {
+  font-weight: bold;
+}
+
+.col-sm .btn {
+  width: 100%;
+}
+
+.result-folder {
+  border: 1px solid black;
+  padding: 10px;
+  margin-top: 20px;
+  border-radius: 5px;
+}
+.missing-jars {
+  margin-top: 20px;
+  width: 200%; /* You can adjust the width value as needed */
+  margin: 0 auto; /* This centers the container */
+}
+.modal-overlay {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background-color: rgba(0, 0, 0, 0.5);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  z-index: 999;
+}
+
+.modal-content {
+  background-color: #fff;
+  padding: 20px;
+  border-radius: 4px;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.2);
+  width: 300px; /* Adjust the width to your desired value */
+  max-width: 90%; /* Set a maximum width to prevent it from getting too wide on large screens */
+}
+
+.modal-content textarea {
+  width: 100%;
+  height: 50px;
+  margin-bottom: 10px;
+}
+.add-content-button {
+  background-color: #007bff;
+  color: #fff;
+  padding: 10px 20px;
+  border: none;
+  border-radius: 4px;
+  font-size: 16px;
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+}
+
+.add-content-button:hover {
+  background-color: #0056b3;
+}
+.jar-list-container {
+  max-height: 300px; /* Set the maximum height as per your requirement */
+  overflow-y: auto; /* Enable vertical scrollbar when content exceeds the height */
+}

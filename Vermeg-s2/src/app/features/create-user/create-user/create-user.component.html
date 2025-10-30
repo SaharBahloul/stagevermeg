@@ -1,0 +1,70 @@
+<div class="center-form">
+<form [formGroup]="form" class="create-user-form">
+  <h2>Créer un utilisateur</h2>
+
+  <div class="form-row">
+
+    <div class="form-group col-md-10">
+      <label>Email</label>
+      <input type="email" class="form-control" formControlName="email" placeholder="Email">
+      <small class="form-text text-danger" *ngIf="form.controls['email'].hasError('required')">
+        Veuillez saisir une adresse e-mail.
+      </small>
+    </div>
+
+    <div class="form-group col-md-10">
+      <label>CIN</label>
+      <input type="text" class="form-control" formControlName="cin" placeholder="CIN">
+      <small class="form-text text-danger" *ngIf="form.controls['cin'].hasError('required')">
+        Veuillez saisir un numéro de CIN.
+      </small>
+    </div>
+
+  </div>
+
+  <div class="form-row">
+
+    <div class="form-group col-md-10">
+      <label>Nom</label>
+      <input type="text" class="form-control" formControlName="nom" placeholder="Nom">
+      <small class="form-text text-danger" *ngIf="form.controls['nom'].hasError('required')">
+        Veuillez saisir un nom.
+      </small>
+    </div>
+
+    <div class="form-group col-md-10">
+      <label>Prénom</label>
+      <input type="text" class="form-control" formControlName="prenom" placeholder="Prénom">
+      <small class="form-text text-danger" *ngIf="form.controls['prenom'].hasError('required')">
+        Veuillez saisir un prénom.
+      </small>
+    </div>
+
+  </div>
+
+  <div class="form-group col-md-10">
+    <label>Rôle</label>
+    <select class="form-control" formControlName="role">
+      <option value="ChefDeProjet">Chef de projet</option>
+      <option value="AdminITVermeg">Admin IT Vermeg</option>
+      <option value="Developpeur">Développeur</option>
+    </select>
+    <small class="form-text text-danger" *ngIf="form.controls['role'].hasError('required')">
+      Veuillez sélectionner un rôle.
+    </small>
+  </div>
+
+  <div class="form-group col-md-10">
+    <label>Mot de passe</label>
+    <input type="password" class="form-control" formControlName="password" placeholder="Mot de passe">
+    <small class="form-text text-danger" *ngIf="form.controls['password'].hasError('required')">
+      Veuillez saisir un mot de passe.
+    </small>
+  </div>
+
+  <button type="submit" class="btn btn-primary" [disabled]="form.invalid" (click)="createUser()">Enregistrer</button>
+
+ <!-- <h4 class="error-message" *ngIf="message">{{message}}</h4> !-->
+
+</form>
+</div>

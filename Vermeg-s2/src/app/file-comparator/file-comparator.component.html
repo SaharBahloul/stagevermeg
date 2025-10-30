@@ -1,0 +1,47 @@
+<div class="container">
+  <div class="actions">
+    <div class="input-group mb-3">
+      <label class="input-group-text">
+        <input type="file" (change)="onFileSelected($event)" accept=".ear" class="form-control-file" />
+        <div class="d-flex justify-content-end">
+          <button class="btn btn-primary" (click)="listMissingJars()" [disabled]="!selectedEarFile">List Missing JARs</button>
+        </div>
+      </label>
+    </div>
+  </div>
+  
+  <div *ngIf="selectedEarFile" class="alert alert-success">
+    Selected File: {{ selectedEarFile.name }}
+    <button class="btn btn-secondary" (click)="clearSelectedFile()">Clear</button>
+  </div>
+
+  <hr>
+
+  <div *ngIf="showMissingJars" class="missing-jars">
+    
+    <div class="jar-list-container"> <!-- Add a container with a fixed height -->
+      <ul class="list-group">
+        <li *ngFor="let jar of missingJars" class="list-group-item">{{ jar }}</li>
+        <li *ngIf="missingJars.length === 0" class="list-group-item">No missing JARs found.</li>
+      </ul>
+    </div>
+  </div>
+
+  <!-- Add Content to EAR Manifest Section -->
+  <div class="add-content-section">
+    <button class="btn btn-success" (click)="openModal()">Add JAR</button>
+    <div *ngIf="showModal" class="modal-overlay">
+      <div class="modal-content">
+        <h3>Enter JAR name</h3>
+        <textarea [(ngModel)]="contentToAdd" class="form-control"></textarea>
+        <div class="modal-buttons">
+          <button class="btn btn-primary" (click)="addContentToEarManifest()">Add</button>
+          <button class="btn btn-secondary" (click)="closeModal()">Cancel</button>
+        </div>
+      </div>
+    </div>
+    <div *ngIf="successMessage" class="alert alert-success mt-3">
+      {{ successMessage }}
+    </div>
+  </div>
+</div>

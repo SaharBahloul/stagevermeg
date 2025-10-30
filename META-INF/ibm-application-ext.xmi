@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?><applicationext:ApplicationExtension xmlns:application="application.xmi" xmlns:applicationext="applicationext.xmi" xmlns:xmi="http://www.omg.org/XMI" xmi:id="ApplicationExtension_1" xmi:version="2.0">
+
+  <moduleExtensions altRoot="ALT-INF/Broker.jar" xmi:id="EjbModuleExtension_1" xmi:type="applicationext:EjbModuleExtension">
+    <module href="META-INF/application.xml#EjbModule_1080980117526" xmi:type="application:EjbModule"/>
+  </moduleExtensions>
+  <moduleExtensions altRoot="ALT-INF/JMSConnector.jar" xmi:id="EjbModuleExtension_2" xmi:type="applicationext:EjbModuleExtension">
+    <module href="META-INF/application.xml#EjbModule_1080980117525" xmi:type="application:EjbModule"/>
+  </moduleExtensions>
+  <moduleExtensions altRoot="ALT-INF/service.jar" xmi:id="EjbModuleExtension_3" xmi:type="applicationext:EjbModuleExtension">
+    <module href="META-INF/application.xml#EjbModule_1080980117524" xmi:type="application:EjbModule"/>
+  </moduleExtensions>
+  <moduleExtensions altRoot="ALT-INF/MegaCommon.war" xmi:id="WebModuleExtension_1" xmi:type="applicationext:WebModuleExtension">
+    <module href="META-INF/application.xml#WebModule_1080980117524" xmi:type="application:WebModule"/>
+  </moduleExtensions>
+  <application href="META-INF/application.xml#Application_ID"/>
+</applicationext:ApplicationExtension>
